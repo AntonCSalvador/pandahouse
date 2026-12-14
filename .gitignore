@@ -1,0 +1,7 @@
+.superpowers/
+.playwright-mcp/
+mockups/assets/candidates/
+dist/
+node_modules/
+.impeccable/review/
+.impeccable/build/
