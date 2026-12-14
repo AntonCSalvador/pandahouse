@@ -1,0 +1,1474 @@
+{
+  "lunch": {
+    "url": "https://sites.google.com/view/panda-house/lunch",
+    "lines": [
+      {
+        "text": "Lunch",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.p_kJwBi-bbzcm6\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Lunch</span></h1>"
+      },
+      {
+        "text": "Lunch Special - ONLY $8.75",
+        "html": "<h3 class=\"zfr3Q OmQG5e CDt4Ke\" dir=\"ltr\" id=\"h.p_ninPLb1Zzi-G_l\" style=\"text-align: left;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_ninPLb1Zzi-G_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_ninPLb1Zzi-G_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_ninPLb1Zzi-G\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">Lunch Special - ONLY $8.75</span></div></h3>"
+      },
+      {
+        "text": "Monday to Saturday 11pm to 3pm",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">Monday to Saturday 11pm to 3pm</span></p>"
+      },
+      {
+        "text": "All Served w. Roast Pork Fried Rice (White Rice Upon Request)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">All Served w. Roast Pork Fried Rice (White Rice Upon Request) </span></p>"
+      },
+      {
+        "text": "L 1. Sweet & Sour Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 1. Sweet &amp; Sour Chicken </span></p>"
+      },
+      {
+        "text": "L 2. Sweet & Sour Pork",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 2. Sweet &amp; Sour Pork</span></p>"
+      },
+      {
+        "text": "L 3. Roast Pork Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 3. Roast Pork Lo Mein </span></p>"
+      },
+      {
+        "text": "L 4. Chicken Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 4. Chicken Lo Mein</span></p>"
+      },
+      {
+        "text": "L 5. Chicken w. Broccoli",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 5. Chicken w. Broccoli</span></p>"
+      },
+      {
+        "text": "L 6. Shrimp w. Broccoli",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 6. Shrimp w. Broccoli</span></p>"
+      },
+      {
+        "text": "L 7. Beef w. Broccoli",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 7. Beef w. Broccoli</span></p>"
+      },
+      {
+        "text": "* L 8. Hot & Spicy Beef",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L 8. Hot &amp; Spicy Beef</span></p>"
+      },
+      {
+        "text": "L 9. Pepper Steak",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L 9. Pepper Steak</span></p>"
+      },
+      {
+        "text": "L10. Boneless Ribs",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L10. Boneless Ribs </span></p>"
+      },
+      {
+        "text": "L11. Honey Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L11. Honey Chicken</span></p>"
+      },
+      {
+        "text": "L12. Sesame Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L12. Sesame Chicken</span></p>"
+      },
+      {
+        "text": "L13. General Tso's Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L13. General Tso's Chicken</span></p>"
+      },
+      {
+        "text": "L14. Teriyaki Chicken (4)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L14. Teriyaki Chicken (4)</span></p>"
+      },
+      {
+        "text": "L15. Teriyaki Beef (4)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L15. Teriyaki Beef (4)</span></p>"
+      },
+      {
+        "text": "L16. Chicken w. Cashew Nuts",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L16. Chicken w. Cashew Nuts</span></p>"
+      },
+      {
+        "text": "L17. Moo Goo Gai Pan",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L17. Moo Goo Gai Pan </span></p>"
+      },
+      {
+        "text": "L18. Roast Pork w. Chinese Vegetable",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L18. Roast Pork w. Chinese Vegetable </span></p>"
+      },
+      {
+        "text": "L19. Chichen w. Chinese Vegetable",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L19. Chichen w. Chinese Vegetable </span></p>"
+      },
+      {
+        "text": "L20. Shrimp w. Chinese Vegetable",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L20. Shrimp w. Chinese Vegetable</span></p>"
+      },
+      {
+        "text": "* L21. Curry Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L21. Curry Chicken</span></p>"
+      },
+      {
+        "text": "* L22. Shrimp w. Garlic Sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L22. Shrimp w. Garlic Sauce</span></p>"
+      },
+      {
+        "text": "L23. Chicken Chow Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L23. Chicken Chow Mein</span></p>"
+      },
+      {
+        "text": "* L24. Chicken w. Garlic Sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L24. Chicken w. Garlic Sauce</span></p>"
+      },
+      {
+        "text": "L25. Shrimp w. Lobster Sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">L25. Shrimp w. Lobster Sauce</span></p>"
+      },
+      {
+        "text": "* L26. Hunan Shrimp",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L26. Hunan Shrimp</span></p>"
+      },
+      {
+        "text": "* L27. Hunan Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L27. Hunan Chicken</span></p>"
+      },
+      {
+        "text": "* L28. Szechuan Beef",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L28. Szechuan Beef</span></p>"
+      },
+      {
+        "text": "* L29. Szechaun Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* L29. Szechaun Chicken</span></p>"
+      },
+      {
+        "text": "*Hot & Spicy",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">*Hot &amp; Spicy </span></p>"
+      },
+      {
+        "text": "We will honor your special request - mild or hotter.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">We will honor your special request - mild or hotter.</span></p>"
+      },
+      {
+        "text": "Just let us know when you order.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">Just let us know when you order.</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "dinner-combo": {
+    "url": "https://sites.google.com/view/panda-house/dinner-combo",
+    "lines": [
+      {
+        "text": "Dinner Combo",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.p_SrtnHJiA0dM2\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Dinner Combo</span></h1>"
+      },
+      {
+        "text": "Dinner Combination Plates - ONLY $10.95",
+        "html": "<h3 class=\"zfr3Q OmQG5e CDt4Ke\" dir=\"ltr\" id=\"h.p_GR4syyxNvbH2_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_GR4syyxNvbH2_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_GR4syyxNvbH2_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_GR4syyxNvbH2\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">Dinner Combination Plates - ONLY $10.95</span></div></h3>"
+      },
+      {
+        "text": "All Served w. Roast Pork Fried Rice & Egg Roll(White Rice Upon Request)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">All Served w. Roast Pork Fried Rice &amp; Egg Roll(White Rice Upon Request)</span></p>"
+      },
+      {
+        "text": "D 1. Sweet & Sour Pork",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 1. Sweet &amp; Sour Pork</span></p>"
+      },
+      {
+        "text": "D 2. Sweet & Sour Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 2. Sweet &amp; Sour Chicken</span></p>"
+      },
+      {
+        "text": "D 3. Chicken Chow Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 3. Chicken Chow Mein </span></p>"
+      },
+      {
+        "text": "D 4. Chicken Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 4. Chicken Lo Mein</span></p>"
+      },
+      {
+        "text": "D 5. Roast Pork Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 5. Roast Pork Lo Mein</span></p>"
+      },
+      {
+        "text": "* D 6. General Tso's Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D 6. General Tso's Chicken</span></p>"
+      },
+      {
+        "text": "D 7. Sesame Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 7. Sesame Chicken</span></p>"
+      },
+      {
+        "text": "D 8. Honey Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 8. Honey Chicken</span></p>"
+      },
+      {
+        "text": "D 9. Chicken w. Broccoli",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D 9. Chicken w. Broccoli</span></p>"
+      },
+      {
+        "text": "D10. Moo Goo Gai Pan",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D10. Moo Goo Gai Pan </span></p>"
+      },
+      {
+        "text": "D11. Chicken w. Cashew Nuts",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D11. Chicken w. Cashew Nuts</span></p>"
+      },
+      {
+        "text": "* D12. Chicken w. Garlic Sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D12. Chicken w. Garlic Sauce</span></p>"
+      },
+      {
+        "text": "D13. Teriyaki Chicken (4)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D13. Teriyaki Chicken (4)</span></p>"
+      },
+      {
+        "text": "D14. Teriyaki Beef (4)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D14. Teriyaki Beef (4)</span></p>"
+      },
+      {
+        "text": "D15. Beef w. Broccoli",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D15. Beef w. Broccoli</span></p>"
+      },
+      {
+        "text": "D16. Pepper Steak",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D16. Pepper Steak</span></p>"
+      },
+      {
+        "text": "* D17. Hot & Spicy Beef",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D17. Hot &amp; Spicy Beef </span></p>"
+      },
+      {
+        "text": "D18. Boneless Ribs",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D18. Boneless Ribs</span></p>"
+      },
+      {
+        "text": "D19. Roast Pork w. Chinese Vegetable",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D19. Roast Pork w. Chinese Vegetable </span></p>"
+      },
+      {
+        "text": "* D20. Szechaun Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D20. Szechaun Chicken</span></p>"
+      },
+      {
+        "text": "D21. Roast Pork Egg Foo Young",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D21. Roast Pork Egg Foo Young</span></p>"
+      },
+      {
+        "text": "D22. Shrimp w. Lobster Sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D22. Shrimp w. Lobster Sauce</span></p>"
+      },
+      {
+        "text": "D23. Shrimp w. Broccoli",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D23. Shrimp w. Broccoli</span></p>"
+      },
+      {
+        "text": "D24. Shrimp w. Chinese Vegetable",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D24. Shrimp w. Chinese Vegetable</span></p>"
+      },
+      {
+        "text": "D25. Sweet & Sour Shrimp",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D25. Sweet &amp; Sour Shrimp</span></p>"
+      },
+      {
+        "text": "* D26. Hunan Beef",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D26. Hunan Beef</span></p>"
+      },
+      {
+        "text": "* D27. Mongolian Beef",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D27. Mongolian Beef</span></p>"
+      },
+      {
+        "text": "* D28. Curry Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* D28. Curry Chicken</span></p>"
+      },
+      {
+        "text": "D29. Bourbon Chicken",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">D29. Bourbon Chicken</span></p>"
+      },
+      {
+        "text": "We will honor your special request for dish cooking",
+        "html": "<h3 class=\"zfr3Q OmQG5e CDt4Ke\" dir=\"ltr\" id=\"h.p_TB3l7zZI1CRc_l\" style=\"text-align: left;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_TB3l7zZI1CRc_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_TB3l7zZI1CRc_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_TB3l7zZI1CRc\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">We will honor your special request for dish cooking</span></div></h3>"
+      }
+    ],
+    "embeds": []
+  },
+  "chefs-special": {
+    "url": "https://sites.google.com/view/panda-house/chefs-special",
+    "lines": [
+      {
+        "text": "Chef's Special",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.p_G3inZdOS1heC\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Chef's Special</span></h1>"
+      },
+      {
+        "text": "Come with White Rice",
+        "html": "<h3 class=\"zfr3Q OmQG5e CDt4Ke\" dir=\"ltr\" id=\"h.p_jUwkY8RF1jeo_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_jUwkY8RF1jeo_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_jUwkY8RF1jeo_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_jUwkY8RF1jeo\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\"> Come with White Rice</span></div></h3>"
+      },
+      {
+        "text": "H 1. Happy Family - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">H 1. Happy Family - 16.95</span></p>"
+      },
+      {
+        "text": "Jumbo shrimp, chicken, beef, roast pork & crab meat sauteed w. bamboo shoot, snow peas,broccoli, bok chai, fresh mushroom, baby corn in delicious chef's special sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Jumbo shrimp, chicken, beef, roast pork &amp; crab meat sauteed w. bamboo shoot, snow peas,broccoli, bok chai, fresh mushroom, baby corn in delicious chef's special sauce</span></p>"
+      },
+      {
+        "text": "* H 2. Triple Delight Hunan Style - 15.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H 2. Triple Delight Hunan Style - 15.75</span></p>"
+      },
+      {
+        "text": "Tender beef, chicken & jumbo shrimp sauteed w. green pepper, carrots, broccoli, baby corn &",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Tender beef, chicken &amp; jumbo shrimp sauteed w. green pepper, carrots, broccoli, baby corn &amp;</span></p>"
+      },
+      {
+        "text": "snow peas in special spicy Hunan brown sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">snow peas in special spicy Hunan brown sauce</span></p>"
+      },
+      {
+        "text": "H 3. Jumbo Shrimp & Scallops - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">H 3. Jumbo Shrimp &amp; Scallops - 16.95</span></p>"
+      },
+      {
+        "text": "Jumbo shrimp & scallop w. vegetable in special white sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Jumbo shrimp &amp; scallop w. vegetable in special white sauce</span></p>"
+      },
+      {
+        "text": "* H 4. Scallop & Beef w. Garlic Sauce - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H 4. Scallop &amp; Beef w. Garlic Sauce - 16.95</span></p>"
+      },
+      {
+        "text": "Sliced beef & scallops w. vegs in special garlic sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Sliced beef &amp; scallops w. vegs in special garlic sauce</span></p>"
+      },
+      {
+        "text": "* H 5. Dragon & Phoenix - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H 5. Dragon &amp; Phoenix - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "General Tso's Chicken and jumbo shrimp in garlic sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">General Tso's Chicken and jumbo shrimp in garlic sauce</span></p>"
+      },
+      {
+        "text": "H 6. Four Season - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">H 6. Four Season - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "Beef, jumbo shrimp, chicken & roast pork w. broccoli & Chinese veg. in special brown sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Beef, jumbo shrimp, chicken &amp; roast pork w. broccoli &amp; Chinese veg. in special brown sauce</span></p>"
+      },
+      {
+        "text": "H 7. Seafood Delight - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">H 7. Seafood Delight - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "Jumbo shrimp, crab meat & scallops sauteed w. broccoli & Chinese veg. in special white sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Jumbo shrimp, crab meat &amp; scallops sauteed w. broccoli &amp; Chinese veg. in special white sauce</span></p>"
+      },
+      {
+        "text": "* H 8. Orange Flavor Shrimp or Beef - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H 8. Orange Flavor Shrimp or Beef - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "* H 9. Salt & Pepper Jumbo Shrimp - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H 9. Salt &amp; Pepper Jumbo Shrimp - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "Jumbo shrimp lightly breaded and fried sauteed w. salt & green pepper, onion and black pepper",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Jumbo shrimp lightly breaded and fried sauteed w. salt &amp; green pepper, onion and black pepper</span></p>"
+      },
+      {
+        "text": "* H10. Sea and Land Eggplant - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H10. Sea and Land Eggplant - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "Chinese eggplant sauteed w/ jumbo shrimp and chicken in chef's special sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Chinese eggplant sauteed w/ jumbo shrimp and chicken in chef's special sauce</span></p>"
+      },
+      {
+        "text": "H11. House Pan Fried Noodles (No Rice) - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">H11. House Pan Fried Noodles (No Rice) - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "Pan fried noodles topped w. stir-fried jumbo shrimp, chicken, roast pork and veggies",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Pan fried noodles topped w. stir-fried jumbo shrimp, chicken, roast pork and veggies</span></p>"
+      },
+      {
+        "text": "* H12. Kung Pao Special - 16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">* H12. Kung Pao Special - </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">16.95</span></p>"
+      },
+      {
+        "text": "Jumbo shrimp and chicken sauteed w. celery, water chestnuts, carrot, pepper and peanuts in chef's special brown sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Jumbo shrimp and chicken sauteed w. celery, water chestnuts, carrot, pepper and peanuts in chef's special brown sauce</span></p>"
+      },
+      {
+        "text": "H13. Lemon Chicken ------------------------------- 15.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">H13. Lemon Chicken </span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">-------------------------------</span><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\"> 15.95</span></p>"
+      },
+      {
+        "text": "Chicken cutlet breaded & fried served w. lemon sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Chicken cutlet breaded &amp; fried served w. lemon sauce</span></p>"
+      },
+      {
+        "text": "*Hot & Spicy - Let us know if you want it mild or hotter",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">*Hot &amp; Spicy - Let us know if you want it mild or hotter</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "healthy-steamed-dishes": {
+    "url": "https://sites.google.com/view/panda-house/healthy-steamed-dishes",
+    "lines": [
+      {
+        "text": "Healthy Steamed Dishes",
+        "html": "<h2 class=\"zfr3Q JYVBee CDt4Ke\" dir=\"ltr\" id=\"h.p_7pxRzy872S1a\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Healthy Steamed Dishes</span></h2>"
+      },
+      {
+        "text": "If you are counting your calories, we have something for you. With no oil added, our steamed dishes are healthy and delicious options for all the weight watchers.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">If you are counting your calories, we have something for you. With no oil added, our steamed dishes are healthy and delicious options for all the weight watchers. </span></p>"
+      },
+      {
+        "text": "We Steam All Vegetable From Any Dishes",
+        "html": "<h3 class=\"zfr3Q OmQG5e CDt4Ke\" dir=\"ltr\" id=\"h.p_-uP1ZJ0X2fcu_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_-uP1ZJ0X2fcu_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_-uP1ZJ0X2fcu_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_-uP1ZJ0X2fcu\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">We Steam All Vegetable From Any Dishes</span></div></h3>"
+      },
+      {
+        "text": "No Oil, Choice w/Brown Sauce, Black Bean Sauce, Garlic Sauce, White Sauce",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">No Oil, Choice w/Brown Sauce, Black Bean Sauce, Garlic Sauce, White Sauce </span></p>"
+      },
+      {
+        "text": "1. Steamed Mixed Vegetable - 10.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">1. Steamed Mixed Vegetable - 10.95</span></p>"
+      },
+      {
+        "text": "2. Steamed Chicken Mixed Vegetable - 12.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">2. Steamed Chicken Mixed Vegetable - 12.95</span></p>"
+      },
+      {
+        "text": "3. Steamed Shrimp Mixed Vegetable - 13.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">3. Steamed Shrimp Mixed Vegetable - 13.95</span></p>"
+      },
+      {
+        "text": "4. Steamed Broccoli & Snow Peas - 11.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">4. Steamed Broccoli &amp; Snow Peas - 11.50</span></p>"
+      },
+      {
+        "text": "5. Steamed Plain Broccoli - 11.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">5. Steamed Plain Broccoli - 11.50</span></p>"
+      },
+      {
+        "text": "6. Steamed Shrimp & Chicken w. Mixed Vegetable - 13.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"\">6. Steamed Shrimp &amp; Chicken w. Mixed Vegetable - 13.95</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "appetizers": {
+    "url": "https://sites.google.com/view/panda-house/appetizers",
+    "lines": [
+      {
+        "text": "Appetizers",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.j392glyhjth\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Appetizers</span></h1>"
+      },
+      {
+        "text": "1 Spring Roll (Veg.) (2) $4.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">1 Spring Roll (Veg.) (2)        $4.15</span></p>"
+      },
+      {
+        "text": "2 Roast Pork Egg Roll $2.10",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">2 Roast Pork Egg Roll          $2.10</span></p>"
+      },
+      {
+        "text": "3 Shrimp Egg Roll (1) $2.30",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">3 Shrimp Egg Roll (1)           $2.30</span></p>"
+      },
+      {
+        "text": "4 Steamed Dumpling (8) $7.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">4 Steamed Dumpling (8)     $7.75</span></p>"
+      },
+      {
+        "text": "5 Fried Dumpling (8) $7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">5 Fried Dumpling (8)            $7.95</span></p>"
+      },
+      {
+        "text": "6 Crab Meat Rangoon (8) $7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">6 Crab Meat Rangoon (8)    $7.95</span></p>"
+      },
+      {
+        "text": "(Cream Cheese)",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    (Cream Cheese)</span></small>"
+      },
+      {
+        "text": "7 Teriyaki Chicken (4) $7.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">7 Teriyaki Chicken (4)          $7.50</span></p>"
+      },
+      {
+        "text": "8 Teriyaki Beef (4) $7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">8 Teriyaki Beef (4)                $7.95</span></p>"
+      },
+      {
+        "text": "9 Boneless Ribs",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">9 Boneless Ribs    </span></p>"
+      },
+      {
+        "text": "(S) $8.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">              (S) $</span><span class=\"C9DxTc\" style=\"\">8.2</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "(L) $14.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">              (L) $1</span><span class=\"C9DxTc\" style=\"\">4.9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "10 BBQ Spare Ribs",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">10 BBQ Spare Ribs    </span></p>"
+      },
+      {
+        "text": "(S) $8.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">               (S) $8.</span><span class=\"C9DxTc\" style=\"\">9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "(L) $16.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">               (L) $1</span><span class=\"C9DxTc\" style=\"\">6</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">.95</span></p>"
+      },
+      {
+        "text": "11 Pu Pu Platter (For 2) $15.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">11 Pu Pu Platter (For 2)       </span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\">   </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">15</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">.95</span></p>"
+      },
+      {
+        "text": "2 Egg Roll",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    2 Egg Roll</span></small>"
+      },
+      {
+        "text": "2 Shrimp",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    2 Shrimp</span></small>"
+      },
+      {
+        "text": "4 Fried Crab Meat Rangoon",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    4 Fried Crab Meat Rangoon</span></small>"
+      },
+      {
+        "text": "2 Chicken Wings",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    2 Chicken Wings</span></small>"
+      },
+      {
+        "text": "2 Teriyaki Beef",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    2 Teriyaki Beef</span></small>"
+      },
+      {
+        "text": "2 Teriyaki Chicken",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    2 Teriyaki Chicken</span></small>"
+      },
+      {
+        "text": "2 Crab Meat Stick",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    2 Crab Meat Stick</span></small>"
+      },
+      {
+        "text": "11a Panda Roll & Roll (Chinese Donuts) $5.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">11a Panda Roll &amp; Roll (Chinese Donuts)        $5.</span><span class=\"C9DxTc\" style=\"\">9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "11b.Panda Cold Noodles $7.55",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">11b.Panda Cold Noodles                                  $</span><span class=\"C9DxTc\" style=\"\">7</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">.55</span></p>"
+      },
+      {
+        "text": "w/ Chef's Special Sesame Sauce",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"\">    w/ Chef's Special Sesame Sauce</span></small>"
+      }
+    ],
+    "embeds": []
+  },
+  "fried-rice": {
+    "url": "https://sites.google.com/view/panda-house/fried-rice",
+    "lines": [
+      {
+        "text": "Fried Rice",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.zcmd1ghwufvr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Fried Rice</span></h1>"
+      },
+      {
+        "text": "18 Plain Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">18 Plain Fried Rice</span></p>"
+      },
+      {
+        "text": "Sm. 5.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sm. 5.50</span></p>"
+      },
+      {
+        "text": "Lg. 7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Lg.  7.95</span></p>"
+      },
+      {
+        "text": "19 Vegetable Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">19 Vegetable Fried Rice</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Sm. 6.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sm. 6.95</span></p>"
+      },
+      {
+        "text": "Lg. 9.55",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Lg. 9.55</span></p>"
+      },
+      {
+        "text": "20 Chicken Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">20 Chicken Fried Rice</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Sm. 7.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sm. 7.25</span></p>"
+      },
+      {
+        "text": "Lg. 9.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Lg. 9.95</span></p>"
+      },
+      {
+        "text": "21 Roast Pork Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">21 Roast Pork Fried Rice</span></p>"
+      },
+      {
+        "text": "Sm. 7.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sm. 7.25</span></p>"
+      },
+      {
+        "text": "Lg. 9.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Lg. 9.95</span></p>"
+      },
+      {
+        "text": "22 Beef Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">22 Beef Fried Rice</span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Sm. 7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Sm. </span><span class=\"C9DxTc\" style=\"\">7.9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "Lg. 10.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Lg. </span><span class=\"C9DxTc\" style=\"\">10.9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "23 Shrimp Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">23 Shrimp Fried Rice</span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Sm. 7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Sm. </span><span class=\"C9DxTc\" style=\"\">7.9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "Lg. 10.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Lg. </span><span class=\"C9DxTc\" style=\"\">10.9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "24 House Special Fried Rice",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">24 House Special Fried Rice</span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Sm. 8.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Sm. </span><span class=\"C9DxTc\" style=\"\">8.2</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "Lg. 11.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Lg. 1</span><span class=\"C9DxTc\" style=\"\">1.9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "soup": {
+    "url": "https://sites.google.com/view/panda-house/soup",
+    "lines": [
+      {
+        "text": "Soup (w. Noodles)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.tt4ctegkym20\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Soup </span><span class=\"Rn3Z1b C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">(w. Noodles)</span></h1>"
+      },
+      {
+        "text": "12 Wonton Soup",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">12 Wonton Soup</span></p>"
+      },
+      {
+        "text": "Pt. 3.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Pt. </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">3.95</span></p>"
+      },
+      {
+        "text": "Qt. 7.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Qt. 7.15</span></p>"
+      },
+      {
+        "text": "13 Egg Drop Soup",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">13 Egg Drop Soup</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Pt. 3.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Pt. </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">3.95</span></p>"
+      },
+      {
+        "text": "Qt. 7.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Qt. </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">7.15</span></p>"
+      },
+      {
+        "text": "14 Chicken Noodle Soup",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">14 Chicken Noodle Soup</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Pt. 3.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Pt. </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">3.95</span></p>"
+      },
+      {
+        "text": "Qt. 7.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Qt. </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">7.15</span></p>"
+      },
+      {
+        "text": "15 Hot & Sour Soup",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">15 Hot &amp; Sour Soup</span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Pt. 4.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Pt. </span><span class=\"C9DxTc\" style=\"\">4.2</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "Qt. 7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Qt. 7.</span><span class=\"C9DxTc\" style=\"\">9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "16 Vegetable Soup",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">16 Vegetable Soup</span><span class=\"C9DxTc\" style=\"font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span></p>"
+      },
+      {
+        "text": "Pt. 4.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Pt. </span><span class=\"C9DxTc\" style=\"\">4.25</span></p>"
+      },
+      {
+        "text": "Qt. 7.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 30.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Qt. </span><span class=\"C9DxTc\" style=\"\">7</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">.95</span></p>"
+      },
+      {
+        "text": "17 House Special Soup (2)",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">17 House Special Soup (2)</span></p>"
+      },
+      {
+        "text": "Chicken, Pork, Shrimp & Wonton & Veggie",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" id=\"h.mcr0uibdgkmi\" style=\"display: block;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Chicken, Pork, Shrimp &amp; Wonton &amp; Veggie</span></small>"
+      },
+      {
+        "text": "Qt. 8.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 15.0pt; padding-left: 0.0pt; text-indent: 15.0pt;\"><span class=\"C9DxTc\" style=\"font-variant: normal;\">Qt. </span><span class=\"C9DxTc\" style=\"\">8</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">.</span><span class=\"C9DxTc\" style=\"\">9</span><span class=\"C9DxTc\" style=\"font-variant: normal;\">5</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "lo-main": {
+    "url": "https://sites.google.com/view/panda-house/lo-main",
+    "lines": [
+      {
+        "text": "Lo Mein (w. Soft Noodles)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.r6o2lxunqw8y\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 10.0pt; margin-top: 0.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Lo Mein </span><span class=\"Rn3Z1b C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">(w. Soft Noodles)</span></h1>"
+      },
+      {
+        "text": "25 Vegetable Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #310500;\">25 Vegetable Lo Mein</span></p>"
+      },
+      {
+        "text": "Sm. 7.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">Sm. 7.75</span></p>"
+      },
+      {
+        "text": "Lg. 10.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">Lg. 10.95</span></p>"
+      },
+      {
+        "text": "26 Roast Pork Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #310500;\">26 Roast Pork Lo Mein</span></p>"
+      },
+      {
+        "text": "Sm. 8.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">Sm. 8.25</span></p>"
+      },
+      {
+        "text": "Lg. 11.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">Lg. 11.50</span></p>"
+      },
+      {
+        "text": "27 Chicken Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #310500;\">27 Chicken Lo Mein</span></p>"
+      },
+      {
+        "text": "Sm. 8.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">Sm. </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">8.25</span></p>"
+      },
+      {
+        "text": "Lg. 11.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">Lg. 11.50</span></p>"
+      },
+      {
+        "text": "28 Beef Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">28 Beef Lo Mein</span></p>"
+      },
+      {
+        "text": "Sm. 8.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Sm. </span><span class=\"C9DxTc\" style=\"color: #310500;\">8.50</span></p>"
+      },
+      {
+        "text": "Lg. 11.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Lg.</span><span class=\"C9DxTc\" style=\"color: #310500;\"> 11.95</span></p>"
+      },
+      {
+        "text": "29 Shrimp Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">29 Shrimp Lo Mein</span></p>"
+      },
+      {
+        "text": "Sm. 8.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Sm. 8.50</span></p>"
+      },
+      {
+        "text": "Lg. 11.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Lg. 1</span><span class=\"C9DxTc\" style=\"color: #310500;\">1.95</span></p>"
+      },
+      {
+        "text": "30 House Special Lo Mein",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">30 House Special Lo Mein</span></p>"
+      },
+      {
+        "text": "Sm. 8.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Sm. </span><span class=\"C9DxTc\" style=\"color: #310500;\">8.9</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">5</span></p>"
+      },
+      {
+        "text": "Lg. 12.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"margin-left: 60.0pt; padding-left: 0.0pt; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Lg. </span><span class=\"C9DxTc\" style=\"color: #310500;\">12.50</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "egg-foo-young": {
+    "url": "https://sites.google.com/view/panda-house/egg-foo-young",
+    "lines": [
+      {
+        "text": "Egg Foo Young(w. White Rice)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.b82rwom0n4qb\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Egg Foo Young</span><span class=\"Rn3Z1b C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">(w. White Rice)</span></h1>"
+      },
+      {
+        "text": "37 Chicken Egg Foo Young $11.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">  37 Chicken Egg Foo Young</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\">$11.15</span></p>"
+      },
+      {
+        "text": "38 Roast Pork Egg Foo Young $11.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">38 Roast Pork Egg Foo Young</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">11.15</span></p>"
+      },
+      {
+        "text": "39 Shrimp Egg Foo Young $11.45",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">39 Shrimp Egg Foo Young</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">11.45</span></p>"
+      },
+      {
+        "text": "40 Vegetable Egg Foo Young $11.45",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\"> 40 Vegetable Egg Foo Young</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">11.45</span></p>"
+      },
+      {
+        "text": "40a House Egg Foo Young $11.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">  40a House Egg Foo Young</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">11.95</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "chow-mei-fun": {
+    "url": "https://sites.google.com/view/panda-house/chow-mei-fun",
+    "lines": [
+      {
+        "text": "Chow Mei Fun (Rice Noodles)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.e6ehnio4ox5c\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Chow Mei Fun (Rice Noodles)</span></h1>"
+      },
+      {
+        "text": "31 Roast Pork Chow Mei Fun $11.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">31 Roast Pork Chow Mei Fun</span><span class=\"C9DxTc\" style=\"color: #000000;\">                    $</span><span class=\"C9DxTc\" style=\"color: #310500;\">11.75</span></p>"
+      },
+      {
+        "text": "32 Chicken Chow Mei Fun $11.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">32 Chicken Chow Mei Fun</span><span class=\"C9DxTc\" style=\"color: #000000;\">                         $</span><span class=\"C9DxTc\" style=\"color: #310500;\">1</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">1.7</span><span class=\"C9DxTc\" style=\"color: #310500;\">5</span></p>"
+      },
+      {
+        "text": "33 Beef Chow Mei Fun $12.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">33 Beef Chow Mei Fun                               $12.25</span></p>"
+      },
+      {
+        "text": "34 Shrimp Chow Mei Fun $12.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">34 Shrimp Chow Mei Fun                           $12.25</span></p>"
+      },
+      {
+        "text": "35 House Special Chow Mei Fun $13.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">35 House Special Chow Mei Fun              $13.15</span></p>"
+      },
+      {
+        "text": "36 Singapore Chow Mei Fun $13.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">36 Singapore Chow Mei Fun                   </span><span class=\"C9DxTc\" style=\"color: #000000;\">  </span><span class=\"C9DxTc\" style=\"color: #ff0000;\">$13.15</span></p>"
+      },
+      {
+        "text": "ITEMS IN RED & BOLD are SPICY",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Arial; font-size: 10.0pt; font-weight: 700; vertical-align: baseline;\">ITEMS IN RED &amp; BOLD are SPICY</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 400; vertical-align: baseline;\"> </span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "vegetable": {
+    "url": "https://sites.google.com/view/panda-house/vegetable",
+    "lines": [
+      {
+        "text": "Vegetable(w. White Rice)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.wluz8fe10acp\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Vegetable</span><span class=\"Rn3Z1b C9DxTc\" style=\"vertical-align: baseline;\">(w. White Rice)</span></h1>"
+      },
+      {
+        "text": "41 Mixed Vegetable $10.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">41 Mixed Vegetable                                </span><span class=\"C9DxTc\" style=\"color: #000000;\">$</span><span class=\"C9DxTc\" style=\"color: #310500;\">10.7</span><span class=\"C9DxTc\" style=\"color: #310500;\">5</span></p>"
+      },
+      {
+        "text": "42 Broccoli w. Garlic Sauce $10.75",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">42 Broccoli w. Garlic Sauce                  $10.75</span></p>"
+      },
+      {
+        "text": "43 Bean Curd w. Mixed Vegetable $11.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">43 Bean Curd w. Mixed Vegetable      </span><span class=\"C9DxTc\" style=\"color: #000000; font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"color: #310500;\">11.95</span></p>"
+      },
+      {
+        "text": "44 Ma Po Tofu $11.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">44 Ma Po Tofu</span><span class=\"C9DxTc\" style=\"color: #000000;\">                                        </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">$11.95</span></p>"
+      },
+      {
+        "text": "44a Eggplant w. Garlic Sauce $13.45",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">4</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">4</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">a Eggplant w. Garlic Sauce</span><span class=\"C9DxTc\" style=\"color: #000000; font-variant: normal;\">               </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">$1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">3.4</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">5</span></p>"
+      },
+      {
+        "text": "ITEMS IN RED & BOLD are SPICY",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Arial; font-size: 10.0pt; font-weight: 700; vertical-align: baseline;\">ITEMS IN RED &amp; BOLD are SPICY</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 400; vertical-align: baseline;\"> </span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "moo-shu": {
+    "url": "https://sites.google.com/view/panda-house/moo-shu",
+    "lines": [
+      {
+        "text": "Moo Shu (w. 4 Pancakes)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.yxcm75ftsls7\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Moo Shu  </span><span class=\"Rn3Z1b C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">(w. 4 Pancakes)</span></h1>"
+      },
+      {
+        "text": "45 Moo Shu Chicken $12.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">45 Moo Shu Chicken</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\">                     $12.50</span></p>"
+      },
+      {
+        "text": "46 Moo Shu Pork $12.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">46 Moo Shu Pork</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\">                             </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">12.50</span></p>"
+      },
+      {
+        "text": "47 Moo Shu Vegetable $12.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">47 Moo Shu Vegetable</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\">             </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">12.50</span></p>"
+      },
+      {
+        "text": "48 Moo Shu Shrimp or Beef $12.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">48 Moo Shu Shrimp or Beef</span><span class=\"C9DxTc\" style=\"\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"\">     </span><span class=\"C9DxTc\" style=\"font-variant: normal;\">$</span><span class=\"C9DxTc\" style=\"\">12.50</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "pork": {
+    "url": "https://sites.google.com/view/panda-house/pork",
+    "lines": [
+      {
+        "text": "Pork (w. White Rice)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.kiq0cyi3k52m\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Pork  </span><span class=\"Rn3Z1b C9DxTc\" style=\"vertical-align: baseline;\">(w. White Rice)</span><span class=\"C9DxTc\" style=\"\"> </span></h1>"
+      },
+      {
+        "text": "49 Sweet & Sour Pork 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">49 Sweet &amp; Sour Pork</span><span class=\"C9DxTc\" style=\"color: #000000;\">                                         </span><span class=\"C9DxTc\" style=\"color: #310500;\">12.65</span></p>"
+      },
+      {
+        "text": "50 Roast Pork w. Broccoli 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">50 Roast Pork w. Broccoli</span><span class=\"C9DxTc\" style=\"color: #000000;\">                                  </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "51 Roast Pork w. Chinese Vegetable 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">51 Roast Pork w. Chinese Vegetable               </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "52 Roast Pork w.Mushroom 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">52 Roast Pork w.Mushroom                              </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "53 Shredded Pork w. Garlic Sauce 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">53 Shredded Pork w. Garlic Sauce                  12.65</span></p>"
+      },
+      {
+        "text": "54 Hot & Spicy Pork 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">54 Hot &amp; Spicy Pork</span><span class=\"C9DxTc\" style=\"color: #000000;\">                                            </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">12.65</span></p>"
+      },
+      {
+        "text": "ITEMS IN RED & BOLD are SPICY",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Arial; font-size: 10.0pt; font-weight: 700; vertical-align: baseline;\">ITEMS IN RED &amp; BOLD are SPICY</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 400; vertical-align: baseline;\"> </span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "chicken": {
+    "url": "https://sites.google.com/view/panda-house/chicken",
+    "lines": [
+      {
+        "text": "Chicken (w. White Rice)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.ufygur6bfqxq\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Chicken </span><span class=\"Rn3Z1b C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">(w. White Rice)</span></h1>"
+      },
+      {
+        "text": "55 Chicken Chow Mein 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">55 Chicken Chow Mein</span><span class=\"C9DxTc\" style=\"color: #000000;\"> </span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\">12.65</span></p>"
+      },
+      {
+        "text": "56 Sweet & Sour Chicken 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">56 Sweet &amp; Sour Chicken</span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "57 Chicken w. Broccoli 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">57 Chicken w. Broccoli</span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "58 Curry Chicken 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">58 Curry Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">12.65</span></p>"
+      },
+      {
+        "text": "59 Chicken w. Mixed Vegetable 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">59 Chicken w. Mixed Vegetable</span><span class=\"C9DxTc\" style=\"color: #000000;\">  </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "60 Chicken w. Snow Peas 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">60 Chicken w. Snow Peas</span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "61 Moo Goo Gai Pan 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">61 Moo Goo Gai Pan</span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #000000;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "62 Chicken w. Cashew Nut 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">62 Chicken w. Cashew Nut</span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\">12.65</span></p>"
+      },
+      {
+        "text": "63 Sesame Chicken 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500;\">63 Sesame Chicken</span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\">14.50</span></p>"
+      },
+      {
+        "text": "64 General Tso's Chicken 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">64 General Tso's Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">14.50</span></p>"
+      },
+      {
+        "text": "65 Pineapple Chicken 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">65 Pineapple Chicken</span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">1</span><span class=\"C9DxTc\" style=\"color: #310500;\">4.50</span></p>"
+      },
+      {
+        "text": "66 Orange Chicken 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">66 Orange Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">4.50</span></p>"
+      },
+      {
+        "text": "67 Honey Chicken 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">67 Honey Chicken</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">12.65</span></p>"
+      },
+      {
+        "text": "68 Szechuan Chicken 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">68 Szechuan </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">C</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">hicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">2.6</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">5</span></p>"
+      },
+      {
+        "text": "69 Hunan Chicken 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">69 Hunan Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">2.6</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">5</span></p>"
+      },
+      {
+        "text": "70 Chicken w. Garlic Sauce 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">70 Chicken w. Garlic Sauce</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">2.6</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">5</span></p>"
+      },
+      {
+        "text": "71 Basil Chicken 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">71 Basil Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">4.50</span></p>"
+      },
+      {
+        "text": "72 Kung Pao Chicken 12.65",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">72 Kung Pao Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">2.6</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">5</span></p>"
+      },
+      {
+        "text": "73 Mongolian Chicken Garnished w/ Rice Noodles 14.50",
+        "html": "<small class=\"zfr3Q TMjjoe CDt4Ke\" dir=\"ltr\" id=\"h.ta03q88kvwi8\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; display: block; line-height: 1.38; margin-bottom: 19.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-size: 13.0pt; font-variant: normal; font-weight: 700; vertical-align: baseline;\">73 Mongolian Chicken </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">Garnished w/ Rice Noodles</span><span class=\"C9DxTc\" style=\"color: #310500; font-size: 13.0pt; font-variant: normal; vertical-align: baseline;\"> </span><span class=\"C9DxTc\" style=\"color: #310500; font-size: 13.0pt; vertical-align: baseline;\">   </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-size: 13.0pt; font-variant: normal; font-weight: 700; vertical-align: baseline;\">14.50</span></small>"
+      },
+      {
+        "text": "73a Bourbon Chicken 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">73a Bourbon Chicken</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\"><span class=\"Apple-tab-span\" style=\"white-space: pre;\"> </span></span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">1</span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">4.50</span></p>"
+      },
+      {
+        "text": "ITEMS IN RED & BOLD are SPICY",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Arial; font-size: 10.0pt; font-weight: 700; vertical-align: baseline;\">ITEMS IN RED &amp; BOLD are SPICY</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 400; vertical-align: baseline;\"> </span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "beef": {
+    "url": "https://sites.google.com/view/panda-house/beef",
+    "lines": [
+      {
+        "text": "Beef (w. White Rice)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.xoxfbv5mbbps\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Beef </span><span class=\"Rn3Z1b C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">(w. White Rice)</span></h1>"
+      },
+      {
+        "text": "74 Beef w. Mushroom 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">74 Beef w. Mushroom                                                  13.50</span></p>"
+      },
+      {
+        "text": "75 Beef w. Broccoli 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">75 Beef w. Broccoli                                                      </span><span class=\"C9DxTc\" style=\"color: #000000;\"> </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">13.50</span></p>"
+      },
+      {
+        "text": "76 Beef w. Mixed Vegetable 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">76 Beef w. Mixed Vegetable</span><span class=\"C9DxTc\" style=\"color: #000000;\">                                        </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">13.50</span></p>"
+      },
+      {
+        "text": "77 Pepper Steak 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">77 Pepper Steak                                                           </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">13.50</span></p>"
+      },
+      {
+        "text": "78 Hot & Spicy Beef 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">78 Hot &amp; Spicy Beef                                                   13.50</span></p>"
+      },
+      {
+        "text": "79 Mongolian Beef Garnished w/ Rice Noodles 14.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 19.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">79 Mongolian Beef  </span><span class=\"C9DxTc\" style=\"color: #310500; font-family: Roboto, Arial; font-size: 8.0pt; font-weight: 700; vertical-align: baseline;\">Garnished w/ Rice Noodles</span><span class=\"C9DxTc\" style=\"color: #310500; font-family: Roboto, Arial; font-weight: 700;\">                   </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">14.50</span></p>"
+      },
+      {
+        "text": "80 Hunan Beef 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">80 Hunan Beef </span><span class=\"C9DxTc\" style=\"color: #000000;\">                                                          </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "81 Beef w. Garlic Sauce 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">81 Beef w. Garlic Sauce                                           </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "82 Szechuan Beef 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">82 Szechuan Beef                                                      </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "83 Curry Beef w. Onion 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">83 Curry Beef w. Onion                                            </span><span class=\"C9DxTc\" style=\"color: #000000;\"> </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "ITEMS IN RED & BOLD are SPICY",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">ITEMS IN RED &amp; BOLD are SPICY</span><span class=\"C9DxTc\" style=\"color: #000000;\"> </span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "shrimp": {
+    "url": "https://sites.google.com/view/panda-house/shrimp",
+    "lines": [
+      {
+        "text": "Shrimp (w. White Rice)",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.ekv68t2z25kk\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Shrimp </span><span class=\"Rn3Z1b C9DxTc\" style=\"vertical-align: baseline;\">(w. White Rice)</span></h1>"
+      },
+      {
+        "text": "84 Sweet & Sour Shrimp 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">84 Sweet &amp; Sour Shrimp</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                   </span><span class=\"C9DxTc\" style=\"color: #310500;\">13.50</span></p>"
+      },
+      {
+        "text": "85 Shrimp w. Broccoli 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">85 Shrimp w. Broccoli</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                       13.50</span></p>"
+      },
+      {
+        "text": "86 Shrimp w. Chinese Vegetable 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">86 Shrimp w. Chinese Vegetable</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                    13.50</span></p>"
+      },
+      {
+        "text": "87 Shrimp w. Lobster Sauce 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">87 Shrimp w. Lobster Sauce</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">              </span><span class=\"C9DxTc\" style=\"color: #310500;\">          </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">    13.50</span></p>"
+      },
+      {
+        "text": "88 Shrimp w. Snow Peas 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">88 Shrimp w. Snow Peas</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                 13.50</span></p>"
+      },
+      {
+        "text": "89 Shrimp w. Garlic Sauce 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">89 Shrimp w. Garlic Sauce</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                             </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "90 Szechuan Shrimp 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">90 Szechuan Shrimp</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                       </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "91 Hunan Shrimp 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">91 Hunan Shrimp</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                            </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "92 Kung Pao Shrimp 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">92 Kung Pao Shrimp</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                       </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "93 Curry Shrimp 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">93 Curry Shrimp</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                                 </span><span class=\"C9DxTc\" style=\"color: #310500;\"> </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">            </span><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-variant: normal; font-weight: 700;\">13.50</span></p>"
+      },
+      {
+        "text": "94 Shrimp w. Cashew Nut 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">94 Shrimp w. Cashew Nut</span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">                              13.50</span></p>"
+      },
+      {
+        "text": "95 Shrimp w. Mixed Vegetable 13.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #310500;\">95 Shrimp w. Mixed Vegetable                     </span><span class=\"C9DxTc\" style=\"color: #310500; font-variant: normal;\">13.50</span></p>"
+      },
+      {
+        "text": "ITEMS IN RED & BOLD are SPICY",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 9.0pt; margin-right: 9.0pt; margin-top: 9.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: center;\"><span class=\"C9DxTc\" style=\"color: #ff0000; font-family: Roboto, Arial; font-weight: 700;\">ITEMS IN RED &amp; BOLD are SPICY</span></p>"
+      }
+    ],
+    "embeds": []
+  },
+  "side-order": {
+    "url": "https://sites.google.com/view/panda-house/side-order",
+    "lines": [
+      {
+        "text": "Side Order & Beverage",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.jzsgmo78onw\" style=\"text-align: center;\"><span class=\"FdCeP C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700; vertical-align: baseline;\">Side Order &amp; Beverage</span></h1>"
+      },
+      {
+        "text": "Side Order",
+        "html": "<h2 class=\"zfr3Q JYVBee CDt4Ke\" dir=\"ltr\" id=\"h.lennl9grvred_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.lennl9grvred_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.lennl9grvred_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.lennl9grvred\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Side Order</span></div></h2>"
+      },
+      {
+        "text": "White Rice Sm. 3.25 Lg. 4.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">White Rice</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">                  </span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Sm. </span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">3.25                 </span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Lg. </span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">4.9</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">5</span></p>"
+      },
+      {
+        "text": "Crispy Noodles 1.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Crispy Noodles</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">                                                1.2</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">5</span></p>"
+      },
+      {
+        "text": "Fortune Cookies (5) 1.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Fortune Cookies (5)</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">                                        1.25</span></p>"
+      },
+      {
+        "text": "French Fries 4.50",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">French Fries</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">                                                    4.50</span></p>"
+      },
+      {
+        "text": "Beverage",
+        "html": "<h2 class=\"zfr3Q JYVBee CDt4Ke\" dir=\"ltr\" id=\"h.m7z0m91x4jjo_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.m7z0m91x4jjo_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.m7z0m91x4jjo_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.m7z0m91x4jjo\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 700;\">Beverage</span></div></h2>"
+      },
+      {
+        "text": "Powerade 2.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Powerade</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">                                                   2.15</span></p>"
+      },
+      {
+        "text": "2 Litter Soda 3.95",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">2 Litter Soda                                               3.</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">95</span></p>"
+      },
+      {
+        "text": "Fanta, Sprite, Cokde, Diet Coke",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Fanta, Sprite, Cokde, Diet Coke</span></p></li>"
+      },
+      {
+        "text": "Water 1.25",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Water</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">                                                            </span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">1.</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">2</span><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">5</span></p>"
+      },
+      {
+        "text": "Soda 2.15",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-weight: 700; vertical-align: baseline;\">Soda                                                             2.15</span></p>"
+      },
+      {
+        "text": "Coke(zero, diet, cherry, vanilla)",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Coke(zero, diet, cherry, vanilla)</span></p></li>"
+      },
+      {
+        "text": "Sprite",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Sprite</span></p></li>"
+      },
+      {
+        "text": "Fanta (orange)",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Fanta (orange)</span></p></li>"
+      },
+      {
+        "text": "Fuze (lemon)",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Fuze (lemon)</span></p></li>"
+      },
+      {
+        "text": "Ginger Ale",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Ginger Ale</span></p></li>"
+      },
+      {
+        "text": "Fresca",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Fresca</span></p></li>"
+      },
+      {
+        "text": "Minute Maid (Lemonade)",
+        "html": "<li class=\"zfr3Q TYR86d eD0Rn\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"background-color: transparent; border-bottom: none; border-left: none; border-right: none; border-top: none; line-height: 1.38; margin-bottom: 12.0pt; margin-left: 0.0pt; margin-right: 0.0pt; margin-top: 12.0pt; padding-bottom: 0.0pt; padding-left: 0.0pt; padding-right: 0.0pt; padding-top: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"color: #000000; font-family: Arial; font-size: 11.0pt; font-style: normal; font-weight: 700; text-decoration: none; vertical-align: baseline;\">Minute Maid (Lemonade)</span></p></li>"
+      }
+    ],
+    "embeds": []
+  },
+  "fried-special": {
+    "url": "https://sites.google.com/view/panda-house/fried-special",
+    "lines": [
+      {
+        "text": "Fried Special",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.p_rwGHKV019DyS\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Fried Special</span></h1>"
+      }
+    ],
+    "embeds": [
+      "<!DOCTYPE html>\n<html>\n<head>\n<style>\n\ntable {\n    font-family: arial, sans-serif;\n    border-collapse: collapse;\n    width: 100%;\n}\n\ntd {\n    border: 1px solid #dddddd;\n    text-align: left;\n    padding: 8px;\n} \n\nth {\n\tbackground-color: #75112d;\n    border: 1px solid #75112d;\n    text-align: left;\n    padding: 8px;\n}\n\ntr:nth-child(even) {\n    background-color: #dddddd;\n}\n</style>\n</head>\n<body>\n\n<table>\n  <tr>\n    <th>Fried Special</th>\n    <th>Order</th>\n    <th>w. French Fires <br>or Pork <br>or Chicken Fried Rice</th>\n    <th>w. Shrimp <br>or Beef Fried Rice </tr>\n  <tr>\n    <td>A 1. Fried Chicken Wings (8)</td>\n    <td> 8.75</td>\n    <td>10.95</td>\n    <td>11.55</td>\n  </tr>\n  <tr>\n    <td>A 2. Fried Crab Meat Sticks (4)</td>\n    <td>6.95</td>\n    <td>8.95</td>\n    <td>9.95</td>\n  </tr>\n  <tr>\n    <td>A 3. Fried Baby Shrimp (15)</td>\n    <td> 7.95</td>\n    <td> 9.95</td>\n    <td>10.95</td>\n  </tr> \n  <tr>\n    <td>A 4. Buffalo Wing or Honey Wings (4)</td>\n    <td> 9.95</td>\n    <td>12.45</td>\n    <td>12.95</td>\n  </tr>\n  <tr>\n    <td>A 5. Chicken Nugget(10)</td>\n    <td>6.95</td>\n    <td>9.15</td>\n    <td>9.95</td>\n  </tr> \n</table>\n\n</body>\n</html>\n"
+    ]
+  },
+  "catering": {
+    "url": "https://sites.google.com/view/panda-house/catering",
+    "lines": [
+      {
+        "text": "Catering",
+        "html": "<h1 class=\"zfr3Q duRjpb CDt4Ke\" dir=\"ltr\" id=\"h.p_xKtqyynvxlx-\" style=\"text-align: center;\"><span class=\"C9DxTc\" style=\"\">Catering</span></h1>"
+      },
+      {
+        "text": "We provide CATERING to Office or Home for special occasions.",
+        "html": "<h2 class=\"zfr3Q JYVBee CDt4Ke\" dir=\"ltr\" id=\"h.p_DUoIu07Dx0-y_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_DUoIu07Dx0-y_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_DUoIu07Dx0-y_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_DUoIu07Dx0-y\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">We provide CATERING to Office or Home for special occasions. </span></div></h2>"
+      },
+      {
+        "text": "We have something for everyone. Just choose any delicious item below. Or if you want something that is not in the list below, just let us know and we will honor your request.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">We have something for everyone. Just choose any delicious item below. Or if you want something that is not in the list below, just let us know and we will honor your request.</span></p>"
+      },
+      {
+        "text": "Please call 904-642-6333 or visit us for more details.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"\">Please call 904-642-6333 or visit us for more details.</span></p>"
+      },
+      {
+        "text": "$62.95 per Tray menu",
+        "html": "<h2 class=\"zfr3Q JYVBee CDt4Ke\" dir=\"ltr\" id=\"h.p_Nu8M31XMx_g2_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_Nu8M31XMx_g2_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_Nu8M31XMx_g2_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_Nu8M31XMx_g2\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">$62.95 per Tray menu</span></div></h2>"
+      },
+      {
+        "text": "Choose any of the following delicious items.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"text-align: left;\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 400;\">Choose any of the following delicious items.</span></p>"
+      },
+      {
+        "text": "Chicken w/ Broccoli",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Chicken w/ Broccoli</span></p></li>"
+      },
+      {
+        "text": "Beef w/ Broccoli",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Beef w/ Broccoli</span></p></li>"
+      },
+      {
+        "text": "Chicken w/ cashew nut",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Chicken w/ cashew nut</span></p></li>"
+      },
+      {
+        "text": "Chicken w/ mix vegetable",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Chicken w/ mix vegetable</span></p></li>"
+      },
+      {
+        "text": "Beef w/ mix vegetable",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Beef w/ mix vegetable</span></p></li>"
+      },
+      {
+        "text": "Moo Goo Gai Pan",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Moo Goo Gai Pan</span></p></li>"
+      },
+      {
+        "text": "Sweet Sour Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sweet Sour Chicken</span></p></li>"
+      },
+      {
+        "text": "Sweet Sour Pork",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sweet Sour Pork</span></p></li>"
+      },
+      {
+        "text": "* Kung Pao Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Kung Pao Chicken</span></p></li>"
+      },
+      {
+        "text": "Pepper Steak w/ onion",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Pepper Steak w/ onion</span></p></li>"
+      },
+      {
+        "text": "Pepper Chicken w/ onion",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Pepper Chicken w/ onion</span></p></li>"
+      },
+      {
+        "text": "Pork Lo Mein",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Pork Lo Mein</span></p></li>"
+      },
+      {
+        "text": "Chicken Lo Mein",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Chicken Lo Mein</span></p></li>"
+      },
+      {
+        "text": "Beef Lo Mein",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Beef Lo Mein</span></p></li>"
+      },
+      {
+        "text": "Shrimp Lo Mein",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Shrimp Lo Mein</span></p></li>"
+      },
+      {
+        "text": "Pork Fried Rice",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Pork Fried Rice</span></p></li>"
+      },
+      {
+        "text": "Chicken Fried Rice",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Chicken Fried Rice</span></p></li>"
+      },
+      {
+        "text": "Beef Fried Rice",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Beef Fried Rice</span></p></li>"
+      },
+      {
+        "text": "Shrimp Fried Rice",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">  Shrimp Fried Rice</span></p></li>"
+      },
+      {
+        "text": "$65.95 per Tray menu",
+        "html": "<h2 class=\"zfr3Q JYVBee CDt4Ke\" dir=\"ltr\" id=\"h.p_htp1k7V6yfko_l\" style=\"text-align: center;\"><div class=\"CjVfdc\" jsaction=\"touchstart:UrsOsc; click:KjsqPd; focusout:QZoaZ; mouseover:y0pDld; mouseout:dq0hvd;fv1Rjc:jbFSOd;CrfLRd:SzACGe;\" jscontroller=\"Ae65rd\"><div class=\"PPhIP rviiZ\" jsname=\"haAclf\"><div aria-describedby=\"h.p_htp1k7V6yfko_l\" aria-disabled=\"false\" aria-hidden=\"true\" aria-label=\"Copy heading link\" class=\"U26fgb mUbCce fKz7Od LRAOtb Znu9nd M9Bg4d\" data-tooltip=\"Copy heading link\" data-tooltip-horizontal-offset=\"0\" data-tooltip-position=\"top\" data-tooltip-vertical-offset=\"12\" jsaction=\"click:cOuCgd; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; focus:AHmuwe; blur:O22p3e; contextmenu:mg9Pef;\" jscontroller=\"mxS5xe\" jsshadow=\"\" role=\"presentation\"><a aria-describedby=\"h.p_htp1k7V6yfko_l\" aria-label=\"Copy heading link\" class=\"FKF6mc TpQm9d\" href=\"#h.p_htp1k7V6yfko\" jsname=\"hiK3ld\" role=\"button\"><div class=\"VTBa7b MbhUzd\" jsname=\"ksKsZd\"></div><span class=\"xjKiLb\" jsslot=\"\"><span class=\"Ce1Y1c\" style=\"top: -11px\"><svg class=\"OUGEr QdAdhf\" fill=\"currentColor\" focusable=\"false\" height=\"22px\" viewbox=\"0 0 24 24\" width=\"22px\"><path d=\"M0 0h24v24H0z\" fill=\"none\"></path><path d=\"M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z\"></path></svg></span></span></a></div></div><span class=\"C9DxTc\" style=\"\">$65.95 per Tray menu</span></div></h2>"
+      },
+      {
+        "text": "Choose any of the following delicious items.",
+        "html": "<p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" style=\"\"><span class=\"C9DxTc\" style=\"font-family: Roboto, Arial; font-weight: 400;\">Choose any of the following delicious items.</span></p>"
+      },
+      {
+        "text": "* Hunan Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Hunan Chicken</span></p></li>"
+      },
+      {
+        "text": "* Hunan Shrimp",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Hunan Shrimp</span></p></li>"
+      },
+      {
+        "text": "* Hunan Beef",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Hunan Beef</span></p></li>"
+      },
+      {
+        "text": "General Tso's Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">General Tso's Chicken</span></p></li>"
+      },
+      {
+        "text": "Sesame Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Sesame Chicken</span></p></li>"
+      },
+      {
+        "text": "Shrimp w/ Broccoli",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Shrimp w/ Broccoli</span></p></li>"
+      },
+      {
+        "text": "Shrimp w/ mix vegetable",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"\">Shrimp w/ mix vegetable</span></p></li>"
+      },
+      {
+        "text": "* Szechuan Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Szechuan Chicken</span></p></li>"
+      },
+      {
+        "text": "* Szechuan Shrimp",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Szechuan Shrimp</span></p></li>"
+      },
+      {
+        "text": "* Szechuan Beef",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Szechuan Beef</span></p></li>"
+      },
+      {
+        "text": "* Chicken w/ Garlic Sauce",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Chicken w/ Garlic Sauce</span></p></li>"
+      },
+      {
+        "text": "* Shrimp w/ Garlic Sauce",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Shrimp w/ Garlic Sauce</span></p></li>"
+      },
+      {
+        "text": "* Beef w/ Garlic Sauce",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Beef w/ Garlic Sauce</span></p></li>"
+      },
+      {
+        "text": "* Orange Chicken",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Orange Chicken</span></p></li>"
+      },
+      {
+        "text": "* Singapore Chow Mei Fun",
+        "html": "<li class=\"zfr3Q TYR86d lsiHE\" dir=\"ltr\" style=\"margin-left: 15.0pt;\"><p class=\"zfr3Q CDt4Ke\" dir=\"ltr\" role=\"presentation\" style=\"margin-left: 0.0pt; padding-left: 0.0pt; text-align: left; text-indent: 0.0pt;\"><span class=\"C9DxTc\" style=\"background-color: rgba(0,0,0,0.0590000004); font-family: 'Source Code Pro', Arial; font-style: italic; font-weight: 700;\">* Singapore Chow Mei Fun</span></p></li>"
+      }
+    ],
+    "embeds": []
+  }
+}
