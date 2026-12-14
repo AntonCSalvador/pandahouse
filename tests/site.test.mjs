@@ -14,6 +14,7 @@ test('build publishes A and all menu prices without the studio or archive', asyn
   assert.match(home, /grubhub\.com\/restaurant\/panda-house/);
   assert.match(home, /ubereats\.com\/store\/panda-house/);
   assert.match(home, /rel="icon" href="assets\/favicon.svg"/);
+  assert.doesNotMatch(home, /Concept food imagery/);
   assert.equal((home.match(/class="dish"/g) || []).length, 6);
   assert.equal((menu.match(/class="menu-item"/g) || []).length, 224);
   assert.equal((menu.match(/class="menu-group"/g) || []).length, 19);

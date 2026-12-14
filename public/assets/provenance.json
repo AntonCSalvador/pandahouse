@@ -1,15 +1,19 @@
 {
   "food": {
     "tool": "built-in image_gen",
-    "file": "takeout-concept.png",
+    "file": "takeout.webp",
     "prompt": "Use case: product-mockup. Create a single professional editorial food photograph asset for a classic Chinese-American takeout restaurant website concept. Wide landscape composition, 3:2 ratio. On a rich matte lacquer-red tabletop (#AE2927), arrange a generous open rectangular white takeout container of glossy sesame chicken with broccoli and golden pork fried rice in foreground left-center, a smaller open carton filled with lo mein noodles at rear right, two golden egg rolls and a small red dipping-sauce cup on cream paper at lower right. A pair of natural wooden chopsticks rests diagonally. Tight inviting overhead three-quarter view, authentic everyday American Chinese takeout portions, natural soft window light, appetizing crunchy texture and realistic sauce, subtle real shadows. Crop food large with no broad empty margins. This is concept imagery, not a photograph of the actual Panda House restaurant. No people, logos, lettering, text, watermarks, chopsticks stuck upright, fancy restaurant plates, luxury presentation, invented branded packaging, decorative dragons or lanterns. Fully photographic, not illustration.",
-    "usage": "Illustrative concept only, replace with real restaurant food photos before publication."
+    "usage": "AI-generated website food imagery. Visible concept label removed at user request; not a photograph of actual Panda House dishes.",
+    "originalFile": "takeout-concept.png",
+    "encoding": "WebP export at original resolution; composition unchanged."
   },
   "storefront": {
-    "file": "storefront-sunny.jpg",
+    "file": "storefront.webp",
     "origin": "https://lh5.googleusercontent.com/p/AF1QipM5lUVSZI4WKGbq7MYk4oc18rMrcDAawJrVVhqD=s2048",
     "source": "https://restaurantjump.com/panda-house-chinese-restaurant-32256/",
-    "usage": "Public listing photo for private prototype; capture date/photographer unverified. Confirm reuse permission before publication."
+    "usage": "Public listing photo for private prototype; capture date/photographer unverified. Confirm reuse permission before publication.",
+    "originalFile": "storefront-sunny.jpg",
+    "encoding": "WebP export at original resolution; composition unchanged."
   },
   "fonts": {
     "source": "https://fonts.google.com/",
@@ -23,6 +27,8 @@
     "prompt": "Create one square seamless tile of fine photocopied paper grain, a flat scanned material texture for a neighborhood Chinese takeout website. Monochrome warm ivory paper with evenly distributed fine charcoal and gray micro-grain, faint organic paper fibers and tiny imperfect ink flecks. Subtle analog risograph / photocopy quality. The texture must be even across the entire image with no lighting gradient, no folds, no edges, no objects, no text, no border, no vignetting and no large stains. This will be repeated and blended at very low opacity over cream and deep-red website surfaces. Fine detail that reads like printed paper at 400 pixels, not sand, stone, fabric or crumpled paper. Truly flat, edge-to-edge material sample.",
     "createdAt": "2026-12-14T01:41:00Z",
     "usage": "Original generated paper texture for the website.",
-    "file": "paper-grain.png"
+    "file": "paper-grain.webp",
+    "originalFile": "paper-grain.png",
+    "encoding": "WebP export at original resolution; composition unchanged."
   }
 }

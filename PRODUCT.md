@@ -32,7 +32,7 @@ Working audience assumption: nearby customers checking the menu, calling for pic
 
 ## Brand Commitments
 
-User approved classic takeout refreshed: warm cream, deep red, near-black, bold storefront-inspired type, panda motif, simple direct wording. User explicitly permits generated graphics, SVGs, and other asset formats. Use generated food images only as clearly disclosed concept imagery until genuine restaurant photos are available.
+User approved classic takeout refreshed: warm cream, deep red, near-black, bold storefront-inspired type, panda motif, simple direct wording. User explicitly permits generated graphics, SVGs, and other asset formats. For production preparation, the user requested removal of the visible concept-food label. The hero was AI-generated; retain that fact in asset provenance and do not describe it as actual restaurant photography.
 
 User selected composition A as the active direction. Preserve C as a separate saved alternative so a later switch remains possible. Continue A's food-first composition, warm cream, red type, and Woon-inspired mobile presentation and printed grain. The generated food photo is accepted for the mockups. Keep readable text above subtle paper texture.
 

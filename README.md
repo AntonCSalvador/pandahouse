@@ -37,7 +37,9 @@ Screenshots show the original and local build captured during the December 2026 
 5. **Choose A; preserve C.** A became the main website. C remains an independent snapshot with its own assets, menu, styles, and scripts for a possible future switch.
 6. **Turn the prototype into a maintainable site.** Separate source and build output, use one menu data source, render real HTML before JavaScript, add metadata and a favicon, and test the resulting pages in an isolated Playwright browser.
 
-Impeccable guided the visual refinement. Superpowers supported the prototype comparison, implementation plan, and review workflow. Generated food imagery and paper texture are separate reusable assets; the food image remains visibly labeled **Concept food imagery**.
+Impeccable guided the visual refinement. Superpowers supported the prototype comparison, implementation plan, and review workflow. The hero food image and paper texture were AI-generated. The visible concept label was removed at the user's request for production preparation; asset provenance remains documented. The hero is not a photograph of Panda House's actual dishes.
+
+Production preparation also makes the textured surfaces span the full viewport, including 1920px and 2560px screens. WebP exports reduce the three raster assets from 6.60 MB to 1.17 MB (about 82%) at their original dimensions. Original source files remain available alongside the optimized exports.
 
 ## Run locally
 

@@ -163,7 +163,7 @@ The type pairing gives storefront lettering its compact, confident shape while k
 
 ## Layout
 
-The shared desktop shell is capped at 1440px. Header, hero, and menu sections use 5.2% horizontal padding, switching to 75px above 1440px. The visit section is a wider tonal band. A/B/C hero grid ratios and ordering remain exploration-specific and should not be imposed on future pages.
+Header, hero, and menu surfaces span the full viewport so their texture and borders reach both edges. Above 1440px, responsive horizontal padding centers approximately 1290px of content. Below that breakpoint, padding follows the original A layout. The visit section is a wider tonal band. A/B/C hero grid ratios and ordering remain exploration-specific and should not be imposed on future pages.
 
 The menu uses a category rail and results area: a 260px rail with a 50px gap at the wide size, reducing to 210px with a 25px gap at 1050px. Dish results form two columns with a 32px gutter, then one column on mobile. Thin rules, short labels, and open space supply organization without card wrappers.
 
@@ -223,7 +223,7 @@ The wings promotion is one full-width linked red strip with cream type, a short 
 
 ### Images and identity
 
-The panda SVG is the recurring identity asset. Food imagery is cover-cropped and visibly captioned as concept imagery. The brighter storefront image has a straight presentation with no border or rotation; its provenance remains with the asset. Keep food illustration, location imagery, and generated paper texture distinct. Do not interpret illustrative food as verified photography of the restaurant's dishes.
+The panda SVG is the recurring identity asset. Food imagery is cover-cropped; its visible concept label was removed at the user's request for production preparation. The hero, paper texture, and storefront now use optimized WebP exports. The brighter storefront image has a straight presentation with no border or rotation; its provenance remains with the asset. Keep generated food imagery, location photography, and generated paper texture distinct in asset documentation. Do not interpret illustrative food as verified photography of the restaurant's dishes.
 
 ## Do's and Don'ts
 
@@ -233,7 +233,7 @@ The panda SVG is the recurring identity asset. Food imagery is cover-cropped and
 - **Do** keep phone ordering prominent and delivery providers explicitly named.
 - **Do** preserve visible keyboard focus, preview tab semantics, native disclosures, and search feedback across responsive layouts.
 - **Do** use rule-separated rows for the existing menu pattern.
-- **Do** disclose generated food imagery as concept imagery and retain asset provenance.
+- **Do** retain generated food imagery's provenance in project documentation.
 
 ### Don't:
 
