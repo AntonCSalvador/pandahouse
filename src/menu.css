@@ -5,5 +5,5 @@
 
 /* One full-page paper layer, including the gutters and expanded menu content. */
 body.menu-page{position:relative;isolation:isolate}
-body.menu-page::before{content:'';position:absolute;inset:0;background:url('assets/paper-grain.webp') repeat;background-size:520px;opacity:.48;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+body.menu-page::before{content:'';position:absolute;inset:0;background:url('assets/paper-grain-520.webp') repeat;background-size:520px;opacity:.48;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
 .menu-page .site-header::before,.menu-page .site-footer::before,.menu-page .menu-intro::before,.menu-page .menu-shell::before{display:none}

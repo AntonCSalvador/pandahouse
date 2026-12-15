@@ -1,0 +1,140 @@
+{
+  "note": "Single-run mobile lab audits, not field Core Web Vitals or ranking measurements.",
+  "results": [
+    {
+      "page": "old-homepage",
+      "url": "https://sites.google.com/view/panda-house/www",
+      "fetchTime": "2026-12-14T22:54:57.785Z",
+      "lighthouseVersion": "13.8.0",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 63,
+        "accessibility": 100,
+        "best-practices": 77,
+        "seo": 92
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 3012.358,
+          "unit": "millisecond",
+          "display": "3.0 s"
+        },
+        "largest-contentful-paint": {
+          "value": 6175.7183,
+          "unit": "millisecond",
+          "display": "6.2 s"
+        },
+        "total-blocking-time": {
+          "value": 267.5,
+          "unit": "millisecond",
+          "display": "270 ms"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0003190716842987217,
+          "unit": "unitless",
+          "display": "0"
+        }
+      },
+      "warnings": []
+    },
+    {
+      "page": "new-homepage",
+      "url": "https://pandahouse-opal.vercel.app/",
+      "fetchTime": "2026-12-14T22:52:29.592Z",
+      "lighthouseVersion": "13.8.0",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 964.557,
+          "unit": "millisecond",
+          "display": "1.0 s"
+        },
+        "largest-contentful-paint": {
+          "value": 1639.557,
+          "unit": "millisecond",
+          "display": "1.6 s"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond",
+          "display": "0 ms"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless",
+          "display": "0"
+        }
+      },
+      "warnings": []
+    },
+    {
+      "page": "new-menu",
+      "url": "https://pandahouse-opal.vercel.app/menu.html",
+      "fetchTime": "2026-12-14T22:52:29.588Z",
+      "lighthouseVersion": "13.8.0",
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "throttling": {
+        "rttMs": 150,
+        "throughputKbps": 1638.4,
+        "requestLatencyMs": 562.5,
+        "downloadThroughputKbps": 1474.5600000000002,
+        "uploadThroughputKbps": 675,
+        "cpuSlowdownMultiplier": 4
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 931.9495,
+          "unit": "millisecond",
+          "display": "0.9 s"
+        },
+        "largest-contentful-paint": {
+          "value": 931.9495,
+          "unit": "millisecond",
+          "display": "0.9 s"
+        },
+        "total-blocking-time": {
+          "value": 0,
+          "unit": "millisecond",
+          "display": "0 ms"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.02654987099742597,
+          "unit": "unitless",
+          "display": "0.027"
+        }
+      },
+      "warnings": []
+    }
+  ]
+}

@@ -189,7 +189,7 @@ h1{font-size:61px}
 
 .site-header,.hero,.menu-section,.visit-section,.visit-strip,.site-footer,.menu-intro,.menu-shell{position:relative;isolation:isolate}
 
-.site-header::before,.hero::before,.menu-section::before,.visit-section::before,.visit-strip::before,.site-footer::before,.menu-intro::before,.menu-shell::before{content:'';position:absolute;inset:0;background:url('assets/paper-grain.webp') repeat;background-size:520px;opacity:.48;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+.site-header::before,.hero::before,.menu-section::before,.visit-section::before,.visit-strip::before,.site-footer::before,.menu-intro::before,.menu-shell::before{content:'';position:absolute;inset:0;background:url('assets/paper-grain-520.webp') repeat;background-size:520px;opacity:.48;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
 
 
 

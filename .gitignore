@@ -3,5 +3,7 @@
 mockups/assets/candidates/
 dist/
 node_modules/
+.vercel/
 .impeccable/review/
 .impeccable/build/
+.vercel

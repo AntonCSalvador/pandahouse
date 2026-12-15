@@ -23,7 +23,8 @@ test('build publishes A and all menu prices without the studio or archive', asyn
     assert.doesNotMatch(html, /\{\{|\?design=|site\.html|Source spells/);
     for (const [, ref] of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
       if (/^[a-z]+:/i.test(ref)) continue;
-      await access(resolve('dist', ref.split(/[?#]/)[0]));
+      const pathname = new URL(ref, `https://example.test/${filename}`).pathname;
+      await access(resolve('dist', '.' + (pathname === '/' ? '/index.html' : pathname)));
     }
   }
   await assert.rejects(access('dist/saved'));
@@ -36,10 +37,11 @@ test('preview serves only built public files with correct HTTP behavior', async 
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const base = `http://127.0.0.1:${server.address().port}`;
   try {
-    for (const path of ['/', '/menu.html', '/assets/favicon.svg']) {
+    for (const path of ['/', '/menu.html', '/assets/favicon.svg', '/robots.txt', '/sitemap.xml']) {
       const response = await fetch(base + path);
       assert.equal(response.status, 200);
     }
+    assert.match((await fetch(base + '/sitemap.xml')).headers.get('content-type'), /application\/xml/);
     const head = await fetch(base + '/', {method:'HEAD'});
     assert.match(head.headers.get('content-type'), /text\/html/);
     assert.equal(await head.text(), '');

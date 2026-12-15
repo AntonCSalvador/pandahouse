@@ -5,7 +5,19 @@
     "prompt": "Use case: product-mockup. Create a single professional editorial food photograph asset for a classic Chinese-American takeout restaurant website concept. Wide landscape composition, 3:2 ratio. On a rich matte lacquer-red tabletop (#AE2927), arrange a generous open rectangular white takeout container of glossy sesame chicken with broccoli and golden pork fried rice in foreground left-center, a smaller open carton filled with lo mein noodles at rear right, two golden egg rolls and a small red dipping-sauce cup on cream paper at lower right. A pair of natural wooden chopsticks rests diagonally. Tight inviting overhead three-quarter view, authentic everyday American Chinese takeout portions, natural soft window light, appetizing crunchy texture and realistic sauce, subtle real shadows. Crop food large with no broad empty margins. This is concept imagery, not a photograph of the actual Panda House restaurant. No people, logos, lettering, text, watermarks, chopsticks stuck upright, fancy restaurant plates, luxury presentation, invented branded packaging, decorative dragons or lanterns. Fully photographic, not illustration.",
     "usage": "AI-generated website food imagery. Visible concept label removed at user request; not a photograph of actual Panda House dishes.",
     "originalFile": "takeout-concept.png",
-    "encoding": "WebP export at original resolution; composition unchanged."
+    "encoding": "WebP export at original resolution; composition unchanged.",
+    "responsiveExports": [
+      {
+        "file": "takeout-768.webp",
+        "sourceFile": "takeout.webp",
+        "encoding": "Pillow Lanczos resize to 768px wide, aspect ratio preserved; WebP quality 82, method 6; no composition edits."
+      },
+      {
+        "file": "takeout-1024.webp",
+        "sourceFile": "takeout.webp",
+        "encoding": "Pillow Lanczos resize to 1024px wide, aspect ratio preserved; WebP quality 82, method 6; no composition edits."
+      }
+    ]
   },
   "storefront": {
     "file": "storefront.webp",
@@ -13,7 +25,19 @@
     "source": "https://restaurantjump.com/panda-house-chinese-restaurant-32256/",
     "usage": "Public listing photo for private prototype; capture date/photographer unverified. Confirm reuse permission before publication.",
     "originalFile": "storefront-sunny.jpg",
-    "encoding": "WebP export at original resolution; composition unchanged."
+    "encoding": "WebP export at original resolution; composition unchanged.",
+    "responsiveExports": [
+      {
+        "file": "storefront-768.webp",
+        "sourceFile": "storefront.webp",
+        "encoding": "Pillow Lanczos resize to 768px wide, aspect ratio preserved; WebP quality 82, method 6; no composition edits."
+      },
+      {
+        "file": "storefront-1024.webp",
+        "sourceFile": "storefront.webp",
+        "encoding": "Pillow Lanczos resize to 1024px wide, aspect ratio preserved; WebP quality 82, method 6; no composition edits."
+      }
+    ]
   },
   "fonts": {
     "source": "https://fonts.google.com/",
@@ -29,6 +53,13 @@
     "usage": "Original generated paper texture for the website.",
     "file": "paper-grain.webp",
     "originalFile": "paper-grain.png",
-    "encoding": "WebP export at original resolution; composition unchanged."
+    "encoding": "WebP export at original resolution; composition unchanged.",
+    "optimizedExport": [
+      {
+        "file": "paper-grain-520.webp",
+        "sourceFile": "paper-grain.webp",
+        "encoding": "Pillow Lanczos resize to 520px wide, aspect ratio preserved; WebP quality 82, method 6; no composition edits."
+      }
+    ]
   }
 }
